@@ -39,5 +39,13 @@
         <span t-else="" t-field="line.product_id.barcode" />
       </td>
     </xpath>
+    <xpath
+      expr="//tr[@name='tr_section_group']/td[@name='td_section_group_quantity']"
+      position="before"
+    >
+      <td name="td_barcode" class="text-center">
+        <span>-</span>
+      </td>
+    </xpath>
   </template>
 </odoo>

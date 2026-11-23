@@ -19,7 +19,8 @@ Usage
 
 Known issues / Roadmap
 ======================
-* None
+* The scannable barcode generation does not support nordic characters, like 
+  ä, ö and å. The alphanumeric code will be printed twice in case of such characters.
 
 Credits
 =======
