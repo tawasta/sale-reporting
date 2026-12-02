@@ -13,19 +13,10 @@ REPORT_TITLE_FIELDS = (
 class ResCompany(models.Model):
     _inherit = "res.company"
 
-    sale_order_report_title = fields.Char(
-        string="Sale Order Report Title",
-        translate=True,
-    )
-    hide_sale_order_report_title = fields.Boolean(
-        string="Hide Sale Order Report Title",
-    )
-    hide_sale_order_report_text = fields.Boolean(
-        string="Hide Sale Order Report Text",
-    )
-    hide_sale_order_report_name = fields.Boolean(
-        string="Hide Sale Order Report Name",
-    )
+    sale_order_report_title = fields.Char(translate=True)
+    hide_sale_order_report_title = fields.Boolean()
+    hide_sale_order_report_text = fields.Boolean()
+    hide_sale_order_report_name = fields.Boolean()
 
     def _register_hook(self):
         """Create the report title columns when the server restarts.
