@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <template
+    id="report_saleorder_document_single_unit_price"
+    inherit_id="sale.report_saleorder_document"
+  >
+    <!-- Header: right after Unit Price. The colspan counter keeps the section and combo -->
+    <!-- rows, whose first cell spans the columns before the total, aligned. -->
+    <xpath
+      expr="//table[hasclass('o_main_table')]//th[@name='th_priceunit']"
+      position="after"
+    >
+      <th
+        name="th_single_unit_price"
+        t-if="doc.company_id.show_sale_report_single_unit_price"
+        class="text-end text-nowrap"
+      >
+        <t t-set="colspan_count" t-value="colspan_count + 1" />
+        <span
+          t-field="doc.company_id.sale_report_single_unit_price_name"
+          t-if="doc.company_id.sale_report_single_unit_price_name"
+        />
+        <span t-else="">Single Unit Price</span>
+      </th>
+    </xpath>
+
+    <!-- Row: the product's own price per unit, e.g. one can of a case of drinks -->
+    <xpath
+      expr="//table[hasclass('o_main_table')]//td[@name='td_product_priceunit']"
+      position="after"
+    >
+      <td
+        name="td_single_unit_price"
+        t-if="doc.company_id.show_sale_report_single_unit_price"
+        class="text-end text-nowrap"
+      >
+        <span t-if="line.product_id" t-field="line.single_unit_price" />
+      </td>
+    </xpath>
+
+    <!-- The grouped section summary rows list one cell per column, so they need a -->
+    <!-- placeholder cell to keep the columns of the rows below aligned. -->
+    <xpath
+      expr="//table[hasclass('o_main_table')]//td[@name='td_section_group_priceunit']"
+      position="after"
+    >
+      <td
+        name="td_single_unit_price"
+        t-if="doc.company_id.show_sale_report_single_unit_price"
+      />
+    </xpath>
+  </template>
+</odoo>
