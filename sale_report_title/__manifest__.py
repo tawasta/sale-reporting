@@ -20,8 +20,8 @@
 
 {
     "name": "Sale Report Title",
-    "summary": "Set different report title for sale print based on SO status",
-    "version": "19.0.1.0.0",
+    "summary": "Set sale print title based on SO status or company settings",
+    "version": "19.0.1.1.0",
     "category": "Reporting",
     "website": "https://github.com/tawasta/sale-reporting",
     "author": "Futural",
@@ -29,5 +29,8 @@
     "application": False,
     "installable": True,
     "depends": ["sale", "web_report_sfs"],
-    "data": ["report/sale_order_report.xml"],
+    "data": [
+        "report/sale_order_report.xml",
+        "views/res_config_settings.xml",
+    ],
 }

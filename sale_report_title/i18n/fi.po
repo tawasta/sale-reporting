@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0-20260810\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-13 12:41+0000\n"
-"PO-Revision-Date: 2026-08-13 12:41+0000\n"
+"POT-Creation-Date: 2026-12-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -16,9 +16,55 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: sale_report_title
+#: model:ir.model,name:sale_report_title.model_res_company
+msgid "Companies"
+msgstr "Yritykset"
+
+#. module: sale_report_title
+#: model:ir.model,name:sale_report_title.model_res_config_settings
+msgid "Config Settings"
+msgstr "Asetukset"
+
+#. module: sale_report_title
 #: model_terms:ir.ui.view,arch_db:sale_report_title.report_saleorder_document
 msgid "Confirmation of order"
 msgstr "Tilausvahvistus"
+
+#. module: sale_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_company__hide_sale_order_report_name
+#: model:ir.model.fields,field_description:sale_report_title.field_res_config_settings__hide_sale_order_report_name
+msgid "Hide Sale Order Report Name"
+msgstr "Piilota myyntitilauksen nimi"
+
+#. module: sale_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_company__hide_sale_order_report_text
+#: model:ir.model.fields,field_description:sale_report_title.field_res_config_settings__hide_sale_order_report_text
+msgid "Hide Sale Order Report Text"
+msgstr "Piilota myyntitilauksen teksti"
+
+#. module: sale_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_company__hide_sale_order_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_config_settings__hide_sale_order_report_title
+msgid "Hide Sale Order Report Title"
+msgstr "Piilota myyntitilauksen otsikko"
+
+#. module: sale_report_title
+#: model_terms:ir.ui.view,arch_db:sale_report_title.res_config_settings_view_form
+msgid ""
+"Hide the document name, e.g. 'Order #', from the heading of Sale Order print"
+msgstr ""
+"Piilota asiakirjan nimi, esim. 'Tarjous #', myyntitilauksen tulosteen "
+"otsikkoriviltä"
+
+#. module: sale_report_title
+#: model_terms:ir.ui.view,arch_db:sale_report_title.res_config_settings_view_form
+msgid "Hide the order number from the heading of Sale Order print"
+msgstr "Piilota tilausnumero myyntitilauksen tulosteen otsikkoriviltä"
+
+#. module: sale_report_title
+#: model_terms:ir.ui.view,arch_db:sale_report_title.res_config_settings_view_form
+msgid "Hide the title in the header of Sale Order print"
+msgstr "Piilota otsikko myyntitilauksen tulosteen ylätunnisteesta"
 
 #. module: sale_report_title
 #: model_terms:ir.ui.view,arch_db:sale_report_title.report_saleorder_document
@@ -29,3 +75,23 @@ msgstr "Pro-Forma lasku"
 #: model_terms:ir.ui.view,arch_db:sale_report_title.report_saleorder_document
 msgid "Quotation"
 msgstr "Tarjous"
+
+#. module: sale_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_company__sale_order_report_title
+#: model:ir.model.fields,field_description:sale_report_title.field_res_config_settings__sale_order_report_title
+msgid "Sale Order Report Title"
+msgstr "Myyntitilauksen otsikko"
+
+#. module: sale_report_title
+#: model_terms:ir.ui.view,arch_db:sale_report_title.res_config_settings_view_form
+msgid "Sale Order Reports"
+msgstr "Myyntitilaustulosteet"
+
+#. module: sale_report_title
+#: model_terms:ir.ui.view,arch_db:sale_report_title.res_config_settings_view_form
+msgid ""
+"Set title for Sale Order print. Defaults to the title based on the order "
+"status if left empty."
+msgstr ""
+"Määritä otsikko myyntitilauksen tulosteelle. Jos kenttä jätetään tyhjäksi, "
+"käytetään tilauksen tilan mukaista otsikkoa."
