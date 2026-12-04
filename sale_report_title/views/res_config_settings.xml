@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.sale.report.title</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="sale.res_config_settings_view_form" />
+    <field name="arch" type="xml">
+      <block name="quotation_order_setting_container" position="after">
+        <block title="Sale Order Reports" name="sale_report_title_settings">
+          <setting
+            id="sale_order_report_title"
+            company_dependent="1"
+            help="Set title for Sale Order print. Defaults to the title based on the order status if left empty."
+          >
+            <field name="sale_order_report_title" />
+          </setting>
+          <setting
+            id="hide_sale_order_report_title"
+            company_dependent="1"
+            help="Hide the title in the header of Sale Order print"
+          >
+            <field name="hide_sale_order_report_title" />
+          </setting>
+          <setting
+            id="hide_sale_order_report_text"
+            company_dependent="1"
+            help="Hide the order number from the heading of Sale Order print"
+          >
+            <field name="hide_sale_order_report_text" />
+          </setting>
+          <setting
+            id="hide_sale_order_report_name"
+            company_dependent="1"
+            help="Hide the document name, e.g. 'Order #', from the heading of Sale Order print"
+          >
+            <field name="hide_sale_order_report_name" />
+          </setting>
+        </block>
+      </block>
+    </field>
+  </record>
+</odoo>
