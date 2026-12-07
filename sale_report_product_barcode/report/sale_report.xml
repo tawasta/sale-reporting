@@ -33,10 +33,9 @@
             t-options="{'widget': 'barcode', 'symbology': 'auto', 'width': 200, 'height': 46, 'humanreadable': False}"
           />
         </div>
-        <div t-if="barcode_as_image">
+        <div>
           <span t-field="line.product_id.barcode" class="text-center" />
         </div>
-        <span t-else="" t-field="line.product_id.barcode" />
       </td>
     </xpath>
     <xpath
