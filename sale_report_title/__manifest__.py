@@ -21,7 +21,7 @@
 {
     "name": "Sale Report Title",
     "summary": "Set sale print title based on SO status or company settings",
-    "version": "19.0.1.1.1",
+    "version": "19.0.1.2.0",
     "category": "Reporting",
     "website": "https://github.com/tawasta/sale-reporting",
     "author": "Futural",

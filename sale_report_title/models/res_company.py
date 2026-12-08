@@ -3,7 +3,8 @@ from odoo.tools import SQL
 from odoo.tools.sql import column_exists
 
 REPORT_TITLE_FIELDS = (
-    "sale_order_report_title",
+    "sale_order_quotation_report_title",
+    "sale_order_confirmation_report_title",
     "hide_sale_order_report_title",
     "hide_sale_order_report_text",
     "hide_sale_order_report_name",
@@ -13,7 +14,12 @@ REPORT_TITLE_FIELDS = (
 class ResCompany(models.Model):
     _inherit = "res.company"
 
-    sale_order_report_title = fields.Char(translate=True)
+    sale_order_quotation_report_title = fields.Char(
+        string="Quotation Report Title", translate=True
+    )
+    sale_order_confirmation_report_title = fields.Char(
+        string="Order Confirmation Report Title", translate=True
+    )
     hide_sale_order_report_title = fields.Boolean()
     hide_sale_order_report_text = fields.Boolean()
     hide_sale_order_report_name = fields.Boolean()

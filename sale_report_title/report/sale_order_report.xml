@@ -2,19 +2,24 @@
 <odoo>
   <template id="report_saleorder_document" inherit_id="sale.report_saleorder_document">
     <xpath expr="//t[@t-set='doc']" position="after">
-      <t t-if="is_pro_forma">
+      <!-- Same check as core, which also prints a pro-forma from the context -->
+      <t t-if="is_pro_forma or env.context.get('proforma')">
         <t t-set="report_title">Pro-Forma Invoice</t>
       </t>
       <t t-elif="doc.state in ['draft', 'sent']">
         <t t-set="report_title">Quotation</t>
+        <t
+          t-set="report_title"
+          t-value="doc.company_id.sale_order_quotation_report_title or report_title"
+        />
       </t>
       <t t-elif="doc.state not in ['draft', 'sent']">
         <t t-set="report_title">Confirmation of order</t>
+        <t
+          t-set="report_title"
+          t-value="doc.company_id.sale_order_confirmation_report_title or report_title"
+        />
       </t>
-      <t
-        t-set="report_title"
-        t-value="doc.company_id.sale_order_report_title or report_title"
-      />
       <t
         t-set="hide_report_title"
         t-value="doc.company_id.hide_sale_order_report_title"

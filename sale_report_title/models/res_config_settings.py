@@ -4,8 +4,13 @@ from odoo import fields, models
 class ResConfigSettings(models.TransientModel):
     _inherit = "res.config.settings"
 
-    sale_order_report_title = fields.Char(
-        related="company_id.sale_order_report_title",
+    sale_order_quotation_report_title = fields.Char(
+        related="company_id.sale_order_quotation_report_title",
+        readonly=False,
+        translate=True,
+    )
+    sale_order_confirmation_report_title = fields.Char(
+        related="company_id.sale_order_confirmation_report_title",
         readonly=False,
         translate=True,
     )
