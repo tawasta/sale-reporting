@@ -8,11 +8,18 @@
       <block name="quotation_order_setting_container" position="after">
         <block title="Sale Order Reports" name="sale_report_title_settings">
           <setting
-            id="sale_order_report_title"
+            id="sale_order_quotation_report_title"
             company_dependent="1"
-            help="Set title for Sale Order print. Defaults to the title based on the order status if left empty."
+            help="Title of the quotation print. Leave empty to use the default title Quotation."
           >
-            <field name="sale_order_report_title" />
+            <field name="sale_order_quotation_report_title" />
+          </setting>
+          <setting
+            id="sale_order_confirmation_report_title"
+            company_dependent="1"
+            help="Title of the order confirmation print. Leave empty to use the default title Confirmation of order."
+          >
+            <field name="sale_order_confirmation_report_title" />
           </setting>
           <setting
             id="hide_sale_order_report_title"
