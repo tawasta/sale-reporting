@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.settings.form.sale.report.single.unit.price</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="sale.res_config_settings_view_form" />
+    <field name="arch" type="xml">
+      <xpath expr="//setting[@id='proforma_configuration']" position="after">
+        <setting
+          id="sale_report_single_unit_price"
+          string="Single Unit Price Column On Sale Order Print"
+          help="Print an extra column with the price of one single unit of the product (e.g. one can), read from the product's own sales price and converted to the order's currency. Useful when selling products as larger units such as cases."
+        >
+          <field name="show_sale_report_single_unit_price" />
+          <field
+            name="sale_report_single_unit_price_name"
+            placeholder="Single Unit Price"
+            invisible="not show_sale_report_single_unit_price"
+          />
+          <div
+            class="text-muted"
+          >Header for the Single Unit Price column in the sale order PDF.</div>
+        </setting>
+      </xpath>
+    </field>
+  </record>
+</odoo>
