@@ -24,7 +24,8 @@
       </th>
     </xpath>
 
-    <!-- Row: the product's own price per unit, e.g. one can of a case of drinks -->
+    <!-- Row: the product's own price per unit, e.g. one can of a case of drinks, -->
+    <!-- hidden along with the other prices when the section collapses them. -->
     <xpath
       expr="//table[hasclass('o_main_table')]//td[@name='td_product_priceunit']"
       position="after"
@@ -34,7 +35,10 @@
         t-if="doc.company_id.show_sale_report_single_unit_price"
         class="text-end text-nowrap"
       >
-        <span t-if="line.product_id" t-field="line.single_unit_price" />
+        <span
+          t-if="line.product_id and not collapse_prices"
+          t-field="line.single_unit_price"
+        />
       </td>
     </xpath>
 

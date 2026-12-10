@@ -6,7 +6,6 @@ class ResCompany(models.Model):
 
     show_sale_report_single_unit_price = fields.Boolean(
         string="Show Single Unit Price Column",
-        default=True,
         help="Print an extra column with the price of one single unit of the product"
         " in the sale order report.",
     )

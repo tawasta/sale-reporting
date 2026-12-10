@@ -9,7 +9,7 @@
         <setting
           id="sale_report_single_unit_price"
           string="Single Unit Price Column On Sale Order Print"
-          help="Print an extra column with the price of one single unit of the product (e.g. one can), read from the product's own sales price. Useful when selling products as larger units such as cases."
+          help="Print an extra column with the price of one single unit of the product (e.g. one can), read from the product's own sales price and converted to the order's currency. Useful when selling products as larger units such as cases."
         >
           <field name="show_sale_report_single_unit_price" />
           <field

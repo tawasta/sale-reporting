@@ -7,7 +7,8 @@ Sale Report Single Unit Price
 =============================
 
 * Adds per product unit price to SO report, e.g. the price of one can in 
-  a multipack of 6 cans, for example.
+  a multipack of 6 cans, for example. The price is read from the product's
+  own sales price and converted to the order's currency.
 * Adds a configuration option to change the column name of the single unit price 
   column in the sale order PDF.
 * Adds a configuration option to enable or disable the single unit price column 
@@ -16,6 +17,7 @@ Sale Report Single Unit Price
 Configuration
 =============
 * Sale > Configuration > Settings > Single Unit Price Column On Sale Order Print
+* The column is disabled by default, enable it per company.
 * The column name is a translated field on the company: to set it for another
   language, activate the language (Settings > Users & Companies > Languages),
   switch your own language (user menu) and save the setting. An empty value

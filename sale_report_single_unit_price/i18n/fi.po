@@ -60,23 +60,26 @@ msgstr "Tunnus"
 #: model:ir.model.fields,help:sale_report_single_unit_price.field_sale_order_line__single_unit_price
 msgid ""
 "Price of one single unit of the product (e.g. one can), as defined on the "
-"product itself. Unlike Unit Price, this does not depend on the price list, "
-"the sold quantity or any discounts."
+"product itself, converted to the order's currency. Unlike Unit Price, this "
+"does not depend on the price list, the sold quantity or any discounts."
 msgstr ""
 "Tuotteen yksittäisen yksikön hinta (esim. yksi tölkki) sellaisena kuin se on"
-" määritelty tuotteessa. Toisin kuin yksikköhinta, tämä ei riipu "
-"hintaluettelosta, myydystä määrästä eikä alennuksista."
+" määritelty tuotteessa, muunnettuna tilauksen valuuttaan. Toisin kuin "
+"yksikköhinta, tämä ei riipu hintaluettelosta, myydystä määrästä eikä "
+"alennuksista."
 
 #. module: sale_report_single_unit_price
 #: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.res_config_settings_view_form
 msgid ""
 "Print an extra column with the price of one single unit of the product (e.g."
-" one can), read from the product's own sales price. Useful when selling "
-"products as larger units such as cases."
+" one can), read from the product's own sales price and converted to the "
+"order's currency. Useful when selling products as larger units such as "
+"cases."
 msgstr ""
 "Tulosta lisäsarake, jossa näytetään tuotteen yksittäisen yksikön hinta "
-"(esim. yksi tölkki) tuotteen omasta myyntihinnasta. Hyödyllinen, kun "
-"tuotteita myydään isompina kokonaisuuksina kuten laatikoina."
+"(esim. yksi tölkki) tuotteen omasta myyntihinnasta muunnettuna tilauksen "
+"valuuttaan. Hyödyllinen, kun tuotteita myydään isompina kokonaisuuksina "
+"kuten laatikoina."
 
 #. module: sale_report_single_unit_price
 #: model:ir.model.fields,help:sale_report_single_unit_price.field_res_company__show_sale_report_single_unit_price
