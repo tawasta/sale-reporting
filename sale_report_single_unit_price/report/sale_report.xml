@@ -15,7 +15,9 @@
         t-if="doc.company_id.show_sale_report_single_unit_price"
         class="text-end text-nowrap"
       >
-        <t t-set="colspan_count" t-value="colspan_count + 1" />
+        <!-- Other modules (e.g. sale_pdf_quote_builder) may restructure the thead -->
+        <!-- so that core's colspan_count is never initialised; do not crash then. -->
+        <t t-if="colspan_count" t-set="colspan_count" t-value="colspan_count + 1" />
         <span
           t-field="doc.company_id.sale_report_single_unit_price_name"
           t-if="doc.company_id.sale_report_single_unit_price_name"
