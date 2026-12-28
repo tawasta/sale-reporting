@@ -6,20 +6,20 @@ class SaleOrderLine(models.Model):
 
     single_unit_price = fields.Float(
         compute="_compute_single_unit_price",
-        help="Price of one single unit of the product (e.g. one can), as defined on the"
-        " product itself, converted to the order's currency. Unlike Unit Price, this"
-        " does not depend on the price list, the sold quantity or any discounts.",
+        help="Unit Price of the line converted to one unit of the product's own unit"
+        " of measure, e.g. the price of one can when the line sells a case of cans."
+        " Like Unit Price, this is the price before discounts.",
         min_display_digits="Product Price",
     )
 
-    @api.depends("product_id.list_price", "currency_id", "order_id.date_order")
+    @api.depends("price_unit", "product_uom_id", "product_id.uom_id")
     def _compute_single_unit_price(self):
-        """Provide the product's own price per unit in the order's currency."""
+        """Provide the line's own price per one unit of the product."""
         for line in self:
-            product = line.product_id
-            line.single_unit_price = product.currency_id._convert(
-                product.list_price,
-                line.currency_id,
-                line.company_id,
-                line.order_id.date_order or fields.Date.today(),
+            # Section and note lines have no unit, and _compute_price needs one.
+            if not line.product_uom_id:
+                line.single_unit_price = line.price_unit
+                continue
+            line.single_unit_price = line.product_uom_id._compute_price(
+                line.price_unit, line.product_id.uom_id
             )
