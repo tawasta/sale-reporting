@@ -33,23 +33,6 @@ msgid "Display Name"
 msgstr "Näyttönimi"
 
 #. module: sale_report_single_unit_price
-#: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.res_config_settings_view_form
-msgid "Header for the Single Unit Price column in the sale order PDF."
-msgstr "Yksittäishinta-sarakkeen otsikko myyntitulosteella."
-
-#. module: sale_report_single_unit_price
-#: model:ir.model.fields,help:sale_report_single_unit_price.field_res_company__sale_report_single_unit_price_name
-#: model:ir.model.fields,help:sale_report_single_unit_price.field_res_config_settings__sale_report_single_unit_price_name
-msgid ""
-"Header of the Single Unit Price column in the sale order report. Leave empty"
-" to use the translated default header. Fill in the value of every language "
-"the reports are printed in."
-msgstr ""
-"Yksittäishinta-sarakkeen otsikko myyntitilauksen tulosteessa. Jätä tyhjäksi,"
-" jos haluat käyttää käännettyä oletusotsikkoa. Täytä arvo jokaiselle "
-"kielelle, joille tulosteita tehdään."
-
-#. module: sale_report_single_unit_price
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_company__id
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_config_settings__id
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_sale_order_line__id
@@ -59,23 +42,21 @@ msgstr "Tunnus"
 #. module: sale_report_single_unit_price
 #: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.res_config_settings_view_form
 msgid ""
-"Print an extra column with the line's unit price converted to one unit of "
-"the product (e.g. one can), before discounts. Useful when selling products "
-"as larger units such as cases."
+"Print the price of one unit of the product (e.g. one can) below the Unit "
+"Price when the line is sold in another unit, such as a case."
 msgstr ""
-"Tulosta lisäsarake, jossa näytetään rivin yksikköhinta muunnettuna tuotteen "
-"yhden yksikön hinnaksi (esim. yksi tölkki) ennen alennuksia. Hyödyllinen, "
-"kun tuotteita myydään isompina kokonaisuuksina kuten laatikoina."
+"Tulosta tuotteen yhden yksikön hinta (esim. yksi tölkki) yksikköhinnan alle,"
+" kun rivi myydään toisessa yksikössä, kuten laatikkona."
 
 #. module: sale_report_single_unit_price
 #: model:ir.model.fields,help:sale_report_single_unit_price.field_res_company__show_sale_report_single_unit_price
 #: model:ir.model.fields,help:sale_report_single_unit_price.field_res_config_settings__show_sale_report_single_unit_price
 msgid ""
-"Print an extra column with the price of one single unit of the product in "
-"the sale order report."
+"Print the price of one unit of the product below the Unit Price in the sale "
+"order report, when the line is sold in another unit."
 msgstr ""
-"Tulosta lisäsarake myyntitilauksen tulosteeseen, jossa näytetään tuotteen "
-"yhden yksikön hinta."
+"Tulosta tuotteen yhden yksikön hinta yksikköhinnan alle myyntitilauksen "
+"tulosteessa, kun rivi myydään toisessa yksikössä."
 
 #. module: sale_report_single_unit_price
 #: model:ir.model,name:sale_report_single_unit_price.model_sale_order_line
@@ -85,34 +66,28 @@ msgstr "Myyntirivi"
 #. module: sale_report_single_unit_price
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_company__show_sale_report_single_unit_price
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_config_settings__show_sale_report_single_unit_price
-msgid "Show Single Unit Price Column"
-msgstr "Näytä yksittäishinta-sarake"
+msgid "Show Single Unit Price"
+msgstr "Näytä yksittäishinta"
 
 #. module: sale_report_single_unit_price
 #: model:ir.model.fields,field_description:sale_report_single_unit_price.field_sale_order_line__single_unit_price
-#: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.report_saleorder_document_single_unit_price
-#: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.res_config_settings_view_form
 msgid "Single Unit Price"
 msgstr "Yksittäishinta"
 
 #. module: sale_report_single_unit_price
-#: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_company__sale_report_single_unit_price_name
-#: model:ir.model.fields,field_description:sale_report_single_unit_price.field_res_config_settings__sale_report_single_unit_price_name
-msgid "Single Unit Price Column Name"
-msgstr "Yksittäishinta-sarakkeen nimi"
-
-#. module: sale_report_single_unit_price
 #: model_terms:ir.ui.view,arch_db:sale_report_single_unit_price.res_config_settings_view_form
-msgid "Single Unit Price Column On Sale Order Print"
-msgstr "Yksittäishinta-sarake myyntitilauksen tulosteeseen"
+msgid "Single Unit Price On Sale Order Print"
+msgstr "Yksittäishinta myyntitilauksen tulosteeseen"
 
 #. module: sale_report_single_unit_price
 #: model:ir.model.fields,help:sale_report_single_unit_price.field_sale_order_line__single_unit_price
 msgid ""
 "Unit Price of the line converted to one unit of the product's own unit of "
 "measure, e.g. the price of one can when the line sells a case of cans. Like "
-"Unit Price, this is the price before discounts."
+"the Unit Price on the printed order, this includes surcharges (negative "
+"discounts) but not discounts."
 msgstr ""
 "Rivin yksikköhinta muunnettuna tuotteen oman yksikön mukaiseksi, esim. yhden"
-" tölkin hinta, kun rivillä myydään laatikollinen tölkkejä. Kuten "
-"yksikköhinta, tämä on hinta ennen alennuksia."
+" tölkin hinta, kun rivillä myydään laatikollinen tölkkejä. Kuten tulostetun "
+"tilauksen yksikköhinta, tämä sisältää lisämaksut (negatiiviset alennukset), "
+"mutta ei alennuksia."
