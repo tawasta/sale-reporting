@@ -40,6 +40,7 @@
         <span
           t-if="line.product_id and not collapse_prices"
           t-field="line.single_unit_price"
+          t-options='{"widget": "float", "decimal_precision": "Product Price"}'
         />
       </td>
     </xpath>

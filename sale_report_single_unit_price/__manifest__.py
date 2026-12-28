@@ -21,7 +21,7 @@
 {
     "name": "Sale Report – Single Unit Price",
     "summary": "Show the price of a single unit in the Sale Order report",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Reporting",
     "website": "https://github.com/tawasta/sale-reporting",
     "author": "Futural",
