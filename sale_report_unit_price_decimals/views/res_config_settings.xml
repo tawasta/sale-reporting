@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.view.form.sale.report.unit.price.decimals</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="sale.res_config_settings_view_form" />
+    <field name="arch" type="xml">
+      <setting id="proforma_configuration" position="after">
+        <setting
+          id="sale_report_unit_price_decimal_precision"
+          string="Sale Report Unit Price Decimals"
+          help="Set the number of decimals shown on unit prices on the sale report. Avoid using fewer decimals than the product's total- and subtotal prices, since the rounding may cause flawed calculations."
+        >
+          <field
+            name="use_sale_report_unit_price_decimal_precision"
+            help="Enable the custom unit price decimal precision on the sale report"
+          />
+          <field name="sale_report_unit_price_decimal_precision" />
+        </setting>
+      </setting>
+    </field>
+  </record>
+</odoo>
