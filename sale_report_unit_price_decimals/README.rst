@@ -19,8 +19,6 @@ Configuration
 Usage
 =====
 * Install the module from Apps
-* Print a Quotation or Sale Order; the Unit Price column now shows the
-  configured number of decimals
 
 Known issues / Roadmap
 ======================

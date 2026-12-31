@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
   <template id="report_saleorder_document" inherit_id="sale.report_saleorder_document">
-    <!-- Show the unit price with the company's configured number of decimals instead -->
-    <!-- of the global "Product Price" decimal precision. With the company's toggle -->
-    <!-- disabled, empty options leave the core rendering untouched. -->
-    <!-- 'min_precision': False stops the qweb float field from injecting price_unit's -->
-    <!-- min_display_digits ("Product Price"), which would trim the configured decimals -->
-    <!-- back down whenever the value has trailing zeros (e.g. 12.50 printing as "12.50" -->
-    <!-- instead of "12.5000" at 4 decimals). -->
     <xpath
       expr="//td[@name='td_product_priceunit']/span[@t-field='line.price_unit']"
       position="attributes"
@@ -16,8 +9,6 @@
         name="t-options"
       >{'precision': doc.company_id.sale_report_unit_price_decimal_precision, 'min_precision': False} if doc.company_id.use_sale_report_unit_price_decimal_precision else {}</attribute>
     </xpath>
-    <!-- The negative-discount branch of the same cell must agree with it, or fall -->
-    <!-- back to core's own options when disabled. -->
     <xpath expr="//td[@name='td_product_priceunit']/span[@t-out]" position="attributes">
       <attribute
         name="t-options"
