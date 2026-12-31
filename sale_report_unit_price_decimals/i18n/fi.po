@@ -1,0 +1,75 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_report_unit_price_decimals
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 00:00+0000\n"
+"PO-Revision-Date: 2026-12-30 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model.fields,help:sale_report_unit_price_decimals.field_res_company__sale_report_unit_price_decimal_precision
+#: model:ir.model.fields,help:sale_report_unit_price_decimals.field_res_config_settings__sale_report_unit_price_decimal_precision
+msgid "Choose the number of decimals shown on unit prices on the sale report"
+msgstr "Valitse yksikköhinnassa näytettävien desimaalien lukumäärä"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model.fields,help:sale_report_unit_price_decimals.field_res_company__use_sale_report_unit_price_decimal_precision
+#: model:ir.model.fields,help:sale_report_unit_price_decimals.field_res_config_settings__use_sale_report_unit_price_decimal_precision
+msgid ""
+"Show unit prices on the sale report with the decimal precision below. "
+"Disable to fall back to the default Product Price precision"
+msgstr ""
+"Näytä yksikköhinnat myynnin tulosteella alla olevalla desimaalitarkkuudella. "
+"Poistamalla tarkkuuden käytöstä tuloste palaa Tuotteen hinta -kentän "
+"oletusdesimaalitarkkuuteen"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model.fields,field_description:sale_report_unit_price_decimals.field_res_company__use_sale_report_unit_price_decimal_precision
+#: model:ir.model.fields,field_description:sale_report_unit_price_decimals.field_res_config_settings__use_sale_report_unit_price_decimal_precision
+msgid "Custom Unit Price Decimal Precision on Sale report"
+msgstr "Mukautettu yksikköhinnan desimaalitarkkuus myynnin tulosteella"
+
+#. module: sale_report_unit_price_decimals
+#: model_terms:ir.ui.view,arch_db:sale_report_unit_price_decimals.res_config_settings_view_form
+msgid "Enable the custom unit price decimal precision on the sale report"
+msgstr "Ota käyttöön yksikköhinnan mukautettu desimaalitarkkuus myynnin tulosteella"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model,name:sale_report_unit_price_decimals.model_res_company
+msgid "Companies"
+msgstr "Yritykset"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model,name:sale_report_unit_price_decimals.model_res_config_settings
+msgid "Config Settings"
+msgstr "Asetukset"
+
+#. module: sale_report_unit_price_decimals
+#: model:ir.model.fields,field_description:sale_report_unit_price_decimals.field_res_company__sale_report_unit_price_decimal_precision
+#: model:ir.model.fields,field_description:sale_report_unit_price_decimals.field_res_config_settings__sale_report_unit_price_decimal_precision
+msgid "Unit price's Decimal precision on Sale report"
+msgstr "Yksikköhinnan desimaalitarkkuus myynnin tulosteella"
+
+#. module: sale_report_unit_price_decimals
+#: model_terms:ir.ui.view,arch_db:sale_report_unit_price_decimals.res_config_settings_view_form
+msgid "Sale Report Unit Price Decimals"
+msgstr "Tulosteen yksikköhinnan desimaalitarkkuus"
+
+#. module: sale_report_unit_price_decimals
+#: model_terms:ir.ui.view,arch_db:sale_report_unit_price_decimals.res_config_settings_view_form
+msgid "Set the number of decimals shown on unit prices on the sale report. Avoid using fewer decimals than the product's total- and subtotal prices, since the rounding may cause flawed calculations."
+msgstr "Aseta myynnin tulosteella yksikköhinnassa näytettävien desimaalien lukumäärä. Vältä pienempää desimaalien lukumäärää kuin tuotteiden välisummilla ja loppusummilla on, sillä pyöristys voi aiheuttaa virheelliset summat."
+
+#. module: sale_report_unit_price_decimals
+#: code:addons/sale_report_unit_price_decimals/models/res_company.py:0
+msgid "The unit price decimal precision on the sale report must be between 0 and 6."
+msgstr "Yksikköhinnan desimaalitarkkuuden on oltava välillä 0–6."

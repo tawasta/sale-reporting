@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <template id="report_saleorder_document" inherit_id="sale.report_saleorder_document">
+    <xpath
+      expr="//td[@name='td_product_priceunit']/span[@t-field='line.price_unit']"
+      position="attributes"
+    >
+      <attribute
+        name="t-options"
+      >{'precision': doc.company_id.sale_report_unit_price_decimal_precision, 'min_precision': False} if doc.company_id.use_sale_report_unit_price_decimal_precision else {}</attribute>
+    </xpath>
+    <xpath expr="//td[@name='td_product_priceunit']/span[@t-out]" position="attributes">
+      <attribute
+        name="t-options"
+      >{'widget': 'float', 'precision': doc.company_id.sale_report_unit_price_decimal_precision} if doc.company_id.use_sale_report_unit_price_decimal_precision else {'widget': 'float', 'decimal_precision': 'Product Price'}</attribute>
+    </xpath>
+  </template>
+</odoo>
